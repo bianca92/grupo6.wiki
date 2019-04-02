@@ -1,5 +1,5 @@
-
 # GRUPO 06 #
+
 
 Proyecto destinado al desarrollo de un sistema de reservas
 mediante subastas para obtener un tiempo compartido, correspondiente 
