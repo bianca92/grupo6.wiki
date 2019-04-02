@@ -1,2 +1,2 @@
-#**ENTREGAS**
+# ENTREGAS #
 ## Entrega 1 ##
