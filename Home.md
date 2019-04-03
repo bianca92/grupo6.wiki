@@ -7,5 +7,5 @@
 **MIEMBROS:**
 * Cabrera Ynchausti, Maria Lucy  (lucy.cabrera.ynchausti@gmail.com)
 * Magne, María Virginia (virmagne94@gmail.com)
-* Necovich, Bianca Stefanía (bian.necovich@hotmail.com)
+* Necovich, Bianca Stefanía (bianneco92@gmail.com)
  
