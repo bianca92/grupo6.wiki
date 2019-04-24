@@ -6,3 +6,8 @@
 * [Épicas](https://drive.google.com/file/d/1EwB8i2DDBd7OquOQG7-Qp2rrrcqvE1EY/view?usp=sharing)
 * [Documento SRS](https://drive.google.com/file/d/1s8kp5LXyQ60miHkFNPaQrIVt0UI8ObCI/view?usp=sharing)
 * [Documento SRS Corrección](https://drive.google.com/file/d/1pmDSifF9JEOnTMlCUKh4fekYSKtlEgjH/view?usp=sharing)
+
+## Entrega 2 ## 
+
+* [PGP](https://drive.google.com/file/d/1fPaJODA6WeC6il0biiqbTFZfQbdHsgqc/view?usp=sharing)
+* [DER](https://drive.google.com/file/d/18-w6-XdFZ-150AtUlOUMp-nTj8yKb2Fy/view?usp=sharing)
