@@ -11,3 +11,4 @@
 
 * [PGP](https://drive.google.com/file/d/1fPaJODA6WeC6il0biiqbTFZfQbdHsgqc/view?usp=sharing)
 * [DER](https://drive.google.com/file/d/18-w6-XdFZ-150AtUlOUMp-nTj8yKb2Fy/view?usp=sharing)
+* [PGP Corrección](https://drive.google.com/file/d/1qd-miLeSaQ6J8W2XrAA6ggQmjOy1AdU9/view?usp=sharing)
