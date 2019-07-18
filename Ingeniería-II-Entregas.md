@@ -16,4 +16,4 @@
 ## Demo 2 ##
 
 * [DTE Subastas](https://drive.google.com/file/d/1rBSk3vI75YFEuUVSsKAZrwunht7kJY_x/view?usp=sharing)
-* [DTE Subastas Correccion](https://drive.google.com/file/d/1LYR7QvgMFdUwLurNASFsQfvFWyqY9dPU/view?usp=sharing)
+* [DTE Subastas Correccion](https://www.lucidchart.com/invitations/accept/b9e5fcd2-9f7a-44b8-9f54-0c53e52ec45b)
